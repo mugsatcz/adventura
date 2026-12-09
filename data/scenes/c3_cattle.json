@@ -2,6 +2,10 @@
   "title": "SCENE_C3_CATTLE",
   "background": "res://art/scenes/c3_cattle.png",
   "placeholder_color": "#8a6b4c",
+  "background_alt": [
+    {"if": "got_halter", "path": "res://art/scenes/c3_cattle_halter_taken.png"},
+    {"if": "crate_moved", "path": "res://art/scenes/c3_cattle_crate_moved.png"}
+  ],
   "walk_area": [[120, 780], [1860, 780], [1880, 930], [40, 930]],
   "depth_scale": [780, 930, 0.85, 1.0],
   "lili_start": [260, 860],
@@ -36,9 +40,18 @@
     {
       "id": "crate",
       "name": "HS_C3_CATTLE_CRATE",
+      "if": "!crate_moved",
       "polygon": [[470, 545], [865, 545], [865, 760], [470, 760]],
       "walk_to": [670, 830],
       "interact": [{"once": "crate_moved", "do": [{"say": "SAY_CRATE_MOVE"}], "else": "SAY_CRATE_DONE"}]
+    },
+    {
+      "id": "crate_moved",
+      "name": "HS_C3_CATTLE_CRATE",
+      "if": "crate_moved",
+      "polygon": [[1295, 545], [1680, 545], [1680, 755], [1295, 755]],
+      "walk_to": [1480, 840],
+      "interact": "SAY_CRATE_DONE"
     },
     {
       "id": "hook",

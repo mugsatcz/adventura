@@ -418,6 +418,9 @@ SCENE_C4_CHIEF,Týpí náčelníka
 HS_C4_RIVER_EXIT_VILLAGE,Zpět do vesnice
 SAY_CANOE_FIX,Díra je ucpaná. Kánoe drží vodu.
 SAY_CROSS,S Malým Jelenem jsme přeplavili řeku.
+HS_C4_RIVER_JELEN,Malý Jelen
+SAY_RIVER_JELEN,"Ta kánoe je děravá. Nejdřív ji musíme spravit."
+SAY_RIVER_JELEN_FIXED,"Kánoe je v pořádku. Stačí vzít pádlo a můžeme na druhý břeh."
 HS_C4_RIVER_CANOE,Kánoe
 SAY_BEAVER_LOOK,Bobr si hlídá hromadu klacků a pádlo. Zadarmo ho nedá.
 SAY_BEAVER_TRADE,Bobr si vzal větev a pustil pádlo. Dobrý obchod.

@@ -15,6 +15,19 @@
       "exit": "c4_village"
     },
     {
+      "id": "jelen",
+      "name": "HS_C4_RIVER_JELEN",
+      "polygon": [[805, 500], [935, 500], [935, 825], [805, 825]],
+      "walk_to": [980, 870],
+      "interact": [
+        {
+          "if": "canoe_fixed",
+          "then": [{"say": "SAY_RIVER_JELEN_FIXED", "who": "jelen"}],
+          "else": [{"say": "SAY_RIVER_JELEN", "who": "jelen"}]
+        }
+      ]
+    },
+    {
       "id": "canoe",
       "name": "HS_C4_RIVER_CANOE",
       "polygon": [[1090, 640], [1410, 640], [1410, 800], [1090, 800]],
